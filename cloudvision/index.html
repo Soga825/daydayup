@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudVision v0.1 - Personal Business Intelligence Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cv-app">
+        <!-- Sidebar -->
+        <aside class="cv-sidebar">
+            <div class="cv-sidebar-header">
+                <div class="cv-brand">
+                    <div class="cv-brand-icon">☁️</div>
+                    <div class="cv-brand-text">
+                        <h1>CloudVision</h1>
+                        <span>Business Intelligence</span>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="cv-sidebar-nav">
+                <div class="cv-nav-section">
+                    <div class="cv-nav-section-title">概览</div>
+                    <button class="cv-nav-item active" data-page="dashboard">
+                        <span class="nav-icon">📊</span>
+                        <span>仪表盘</span>
+                    </button>
+                </div>
+
+                <div class="cv-nav-section">
+                    <div class="cv-nav-section-title">分析</div>
+                    <button class="cv-nav-item" data-page="frameworks">
+                        <span class="nav-icon">🎯</span>
+                        <span>分析框架</span>
+                    </button>
+                    <button class="cv-nav-item" data-page="practice">
+                        <span class="nav-icon">🧠</span>
+                        <span>辅导练习</span>
+                    </button>
+                </div>
+
+                <div class="cv-nav-section">
+                    <div class="cv-nav-section-title">数据</div>
+                    <button class="cv-nav-item" data-page="industries">
+                        <span class="nav-icon">🏢</span>
+                        <span>行业数据</span>
+                    </button>
+                    <button class="cv-nav-item" data-page="companies">
+                        <span class="nav-icon">📋</span>
+                        <span>公司档案</span>
+                    </button>
+                </div>
+
+                <div class="cv-nav-section">
+                    <div class="cv-nav-section-title">成长</div>
+                    <button class="cv-nav-item" data-page="ainews">
+                        <span class="nav-icon">📡</span>
+                        <span>AI情报站</span>
+                    </button>
+                    <button class="cv-nav-item" data-page="metrics">
+                        <span class="nav-icon">📈</span>
+                        <span>指标追踪</span>
+                    </button>
+                    <button class="cv-nav-item" data-page="learn">
+                        <span class="nav-icon">📚</span>
+                        <span>学习文档</span>
+                    </button>
+                </div>
+            </nav>
+
+            <div class="cv-sidebar-footer">
+                CloudVision v0.1<br>
+                Week 1: Business Analysis Foundation
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="cv-main">
+            <!-- Header -->
+            <header class="cv-header">
+                <div class="cv-header-left">
+                    <h2 id="cv-page-title">仪表盘</h2>
+                </div>
+                <div class="cv-header-right">
+                    <span style="font-size: 0.82rem; color: var(--cv-text-muted);">Week 1 / 14</span>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="cv-content">
+                <div class="cv-page active" id="page-dashboard">
+                    <!-- Rendered by JS -->
+                </div>
+                <div class="cv-page" id="page-frameworks"></div>
+                <div class="cv-page" id="page-practice"></div>
+                <div class="cv-page" id="page-industries"></div>
+                <div class="cv-page" id="page-companies"></div>
+                <div class="cv-page" id="page-ainews"></div>
+                <div class="cv-page" id="page-metrics"></div>
+                <div class="cv-page" id="page-learn"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="cv-modal-overlay" id="modal-framework"></div>
+
+    <!-- Scripts -->
+    <script src="js/db.js"></script>
+    <script src="js/practice.js"></script>
+    <script src="js/ainews.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
